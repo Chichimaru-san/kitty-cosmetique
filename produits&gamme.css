@@ -1,0 +1,85 @@
+
+a[href="produits&gamme.html"]{
+    color: #72384b!important;
+    /* text-decoration: underline solid  #72384b 1px; */
+    padding-bottom: 10px ;
+    border-bottom: #72384b solid 3px;
+}
+
+header{
+    background: linear-gradient(to right bottom,rgba(255, 192, 203, 0.5),palevioletred),url(icon_img/shamblen-studios-xwM61TPMlYk-unsplash.jpg);
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    background-position: center;
+    height: 50vh;
+    width: 99vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    font-weight: 500 ;
+    font-size: 4em;
+    color: white;
+    margin-bottom: 5%;
+    border-radius: 0  0 10px 10px ;
+
+}
+body{
+    background-color: rgb(255, 255, 255);
+}
+section{
+    height: 100vh;
+}
+    
+section h3{
+    font-size: 4em;
+    margin: 2.5% 0 0 2.5%;
+    /* padding: 5%; */
+    text-transform: capitalize;
+    text-align: center;
+}
+hr{
+    border: pink solid 3px;
+    width: 5%;
+    position:relative;
+    left: 49%;
+    top: 3%;
+}
+section p{
+    font-size: 1em;
+    font-weight: 100;
+    font-family: cursive;
+    text-transform: capitalize;
+    text-align: center;
+    margin: 2%;
+}
+h6,s{
+    font-size: 1em;
+    font-weight: 700;
+    font-family: cursive;
+    text-align: center;
+    padding:3%;
+
+}
+.container{
+    display: flex;
+    justify-content: space-evenly;
+    gap: 5%;
+    overflow-x: scroll;
+    scrollbar-width: thin;
+    scrollbar-color: rgb(255, 206, 222) white ;
+    box-shadow: 0 0 5px 3px grey;
+    border-radius: 10px;
+    margin: 5%;
+    padding: 1%;
+}
+
+.container img{
+    /* border: solid 3px black; */
+    height: 40vh;
+    
+
+}
+s{
+    color: rgb(168, 229, 159);
+}

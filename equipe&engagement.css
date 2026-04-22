@@ -1,0 +1,100 @@
+a[href="equipe&engagement.html"]{
+    color: #72384b!important;
+    /* text-decoration: underline solid  #72384b 1px; */
+    padding-bottom: 10px ;
+    border-bottom: rgb(114, 56, 75) solid 3px;
+}
+
+h2{
+    text-align: center;
+    padding: 3%;
+    font-size: 3em;
+}
+header{
+    background:linear-gradient(rgb(0, 0, 0,0.7),rgb(0, 0, 0,0.6)),url(icon_img/jamie-street-JBQdeLezIxQ-unsplash.jpg);
+    height: 220vh;
+    width: 99vw;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    /* background-attachment: fixed; */
+    color: white;
+    text-wrap: balance;
+    text-align: justify;
+    font-size: 2em;
+}
+#member1,#member2{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+#member1 div,#member2 div{
+    width: 30% ;
+    margin: 3%;
+    box-shadow: 0 0 5px 2px black;
+    border-radius: 10px;
+    padding: 2%;
+
+
+}
+
+#member1 img{
+    margin:10% 35% 10% 0;
+
+}
+#member1 div{
+    width: 30%;
+}
+header img{
+    border: black solid 3px;
+    position: relative;
+    box-shadow: 0 0 5px 3px;
+    height: 500px;
+    border-radius: 50%;
+}
+hr{
+    width: 5%;
+    margin-left: 47.5%;
+    border:#bb718a 3px solid
+}
+
+
+#section1{
+    background: rgb(255, 228, 233);
+    height: 55vh;
+    color: rgb(60, 60, 60);
+    font-size: 2em;
+    text-align: center;
+    /* text-wrap: balance; */
+}
+#section1 p{
+    padding: 0 5% 10% 5%;
+}
+
+#section2{
+    font-size:2em ;
+    padding: 5%;
+    border-radius: 20px;
+    background-color: rgb(255, 255, 255);
+    box-shadow: 0 0 10px 3px #d1d1d1;
+    margin: 5%;
+}
+
+#section3{
+    font-size: 2em;
+    background-color: rgb(175, 174, 174);
+    color: white;
+    height: 50vh;
+    padding: 5%;
+    text-align: center;
+}
+#section3 h2{
+    text-transform: capitalize;
+    color: pink;
+}
+#section3 p{
+    margin: 5%;
+}
+/* #up{
+    background-color: rgb(175, 174, 174) ;
+} */

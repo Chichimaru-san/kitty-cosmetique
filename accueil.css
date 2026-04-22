@@ -1,0 +1,189 @@
+
+a[href="accueil.html"]{
+    color: #72384b!important;
+    /* text-decoration: underline solid  #72384b 1px; */
+    padding-bottom: 10px ;
+    border-bottom: #72384b solid 3px;
+    /* background-color: #fbdfe8;
+    border-radius: 10%;
+    padding: 20%; */
+}
+
+/* !!!ACCUEIL!!! */
+header{
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5),rgba(0, 0, 0, 0.5)),url(icon_img/9fb118d3d637cf3ac9bba3343ac52e69.jpg);
+    /* backdrop-filter: url(icon_img/9fb118d3d637cf3ac9bba3343ac52e69.jpg) linear-gradient(rgba(0, 0, 0, 0.5); */
+    height: 100vh;
+    width: 99vw;
+    /*background: center; */
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    /* display: flex;
+    flex-direction: column; */
+}
+
+header>div{
+    color:white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center; 
+    text-align: center;
+    height:77vh;
+    text-wrap: balance;
+    /* border: solid 5px black; */
+}
+header h1{
+    font-size: 5em;
+    padding: 0 5%;
+    text-transform: capitalize;
+}
+header em{
+    color: palevioletred;
+    font-family:"rouge script" ;
+    font-weight: 500;
+    text-shadow: 0 3px 2px #000000 ;
+}
+header p{
+    font-size: 2em;
+    margin-top: 5%;
+    padding: 0 10%; 
+}
+
+/* !!!!section1:catégories!!!! */
+
+#section1{
+    display: flex;
+    flex-direction: column;
+    height:450vh ;
+    width: 999w;
+    background-color: #ffd7de;
+}
+.type{
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: end;
+    height: 100vh;   
+    /* border: #72384b solid 3px;  */
+    margin: 5% 3%;
+    position:relative;
+    right: 15%;
+}
+.img{
+    height: 450px;
+    border-radius: 50%;
+    /* border: #ffffff dotted 5px; */
+    padding: 1%;
+    align-self: end;
+    margin: 0 80px 0 0 ;
+    box-shadow: 0 0 5px 3px pink ;
+    background-color: #fff;
+    
+}
+
+#section1 .text{
+    /* border: #000000 4px solid; */
+    width: 20%;
+    height: 50%;
+    font-size: 2em;
+    text-wrap: balance;
+    align-self:center;
+    background-color: #ffd7de;
+    border-bottom-left-radius: 20px;
+    border-top-right-radius: 20px;
+    padding: 5%;
+    box-shadow: 0 0 5px 3px pink ;
+
+}
+
+.text h3{
+    font-weight: 700;
+    font-size:3rem ;
+    margin-bottom: 2%;
+}
+
+/*!!!Rating---section2!!!*/
+
+#section2{
+    height: 120vh;
+}
+.avis img{
+    width:200px;
+}
+#avis{
+    display: flex;
+    justify-content: center;
+    /* align-items: center; */
+    gap: 5%;
+}
+/* .rate{
+    height: 10px;
+    width: ;
+} */
+.avis{
+    display: flex;
+    flex-direction: column;
+    padding: 3%;
+    /* border: #000000 solid 2px; */
+    border-radius: 20px;
+    box-shadow: 0 0 5px 3px grey;
+    position: relative;
+    bottom: 30vh;
+}
+.avis img {
+    align-self: center;
+}
+#section2 h3{
+    font-size: 3em;
+    text-align: center;
+    margin: 5% 0 5% 0;
+}
+#section2 h6{
+    color: grey;
+}
+#section2 h6,#section2 p{
+    font-size: 2em;
+}
+hr{
+    width: 10%;
+    margin: 0 0 20% 45%;
+    border: #ffc0cb 3px solid;
+    border-radius: 5px;
+}
+
+/* offres */
+#offre{
+    background-color: #72384b;
+    color: white;
+}
+#offre h3{
+    font-size: 3em;
+    text-align: center;
+    margin: 0 0 5% 0;
+    padding: 5% 0 0;
+ 
+}
+#offrediv{
+        display: flex;
+        justify-content: space-evenly;
+
+}
+#offre img{
+    height: 30vh;
+    border-radius: 5px;
+}
+#offre hr{
+    width: 5%;
+    margin: 0 0 5% 47.5%;
+    border: #ffc0cb 3px solid;
+}
+#offre p,#offre h6{
+    font-size: 2em;
+    text-transform: capitalize;
+    text-wrap: nowrap;
+    margin: 5%;
+}
+s{
+    color: rgb(168, 229, 159);
+}

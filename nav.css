@@ -1,0 +1,106 @@
+/* general */
+*{
+    font-family:  "tangerine",cursive;
+    margin: 0;
+    /* border: #000000 solid 2px; */
+}
+#navsup{
+    background-color: pink;
+    display: flex;
+    margin: 0;
+    padding: 1%;
+    height: 2vh;
+    width: 98%;
+    /* border-bottom:5px solid #cacaca; */
+    box-shadow:0px 3px 2px 1px  palevioletred;   
+    /* position: sticky; */
+    z-index: 6;
+}
+#navsup ul{
+    list-style: none;
+    display: flex;
+    width: 80vw;
+    justify-content: end;
+    gap: 1%;
+    /* border: #000 solid 3px; */
+}
+
+#navsup ul img{
+    height: 1.5em;
+}
+#navsup h4{
+    padding-left: 3%;
+    font-size: 1.5em;
+}
+ #logo{
+    height: 7em;
+    position: sticky;
+}
+#navpage{
+    display: flex;
+    position: sticky;
+    background-color: #fff;
+    box-shadow:0px 3px 2px 1px  palevioletred; 
+    width: 99vw;
+    z-index: 5;
+    top:0;
+}
+#navpage h3{
+    align-self: center;
+    text-align: center;
+    font-size: 3em;
+    font-family: "rouge script",cursive;
+    font-weight: 400;
+    text-shadow: 0 3px 2px pink;
+}
+#navpage ul{
+    list-style:none ;
+    display: flex;
+    width: 80vw;
+    justify-content: end;
+    align-items: center;
+    gap: 5%;
+    /* text-align: center; */
+    /* padding: 3% 0; */
+    /* border: 3px solid black; */
+}
+
+#navpage ul a{
+    text-decoration: none;
+    color: palevioletred;
+    /* border: 3px solid black; */
+}
+#navpage ul a:hover{
+    color: #72384b;
+    /* text-decoration: underline solid  #72384b 1px; */
+    padding-bottom: 10px;
+    border-bottom: #72384b solid 3px;
+    /* border-radius: 5% */
+}
+/* a[href="accueil.html"]:hover,a[href="contact.html"]:hover{
+    border-radius: 10%;
+    padding: 20%;
+} */
+
+#navpage li{
+    font-size: 2em;
+    font-weight: 700;
+}
+
+
+
+#up{
+    position: sticky;
+    display: flex;
+    justify-content: center;
+    align-self: flex-end;
+    bottom: 0;
+    /* height: 10vh; */
+    /* border: #72384b solid 3px; */
+    /* left: 50vw; */
+    
+    
+}
+#up:hover{
+    filter: brightness(50%);
+}
